@@ -53,3 +53,8 @@ h1 em{letter-spacing:-.055em;font-weight:800;-webkit-text-stroke:1.5px #9beaf0}
     background-size: 200% 200%;
     background-position: 100% 100%;
 }
+.animal-img.sunlight {
+    background-image: url('turtle.jpg');
+    background-size: cover;
+    background-position: center;
+}
