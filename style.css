@@ -18,3 +18,38 @@ h1 em{letter-spacing:-.055em;font-weight:800;-webkit-text-stroke:1.5px #9beaf0}
 @media(max-width:950px){header{padding-inline:4vw}nav{gap:16px}.brand{font-size:14px}}
 @media(max-width:800px){h1{font-size:clamp(3.3rem,10vw,6rem);letter-spacing:-.06em}.brand{font-size:14px}#depthRead{font-size:16px}}
 @media(max-width:500px){h1{font-size:clamp(2.5rem,12.3vw,3.8rem);line-height:1.06}.hero h2{font-size:26px}.hero p{font-size:16px}.kicker{letter-spacing:.08em}.brand{font-size:13px}}
+.animal-img.sunlight {
+    background-image: url('images/turtle.jpg');
+}
+
+.animal-img {
+    background-size: cover;
+    background-position: center;
+}
+/* แมงกะพรุน */
+.animal-img.twilight {
+    background-image: url('animals.png');
+    background-size: 200% 200%;
+    background-position: 0% 0%;
+}
+
+/* ปลาแองเกลอร์ */
+.animal-img.midnight {
+    background-image: url('animals.png');
+    background-size: 200% 200%;
+    background-position: 100% 0%;
+}
+
+/* ปลิงทะเล */
+.animal-img.abyss {
+    background-image: url('animals.png');
+    background-size: 200% 200%;
+    background-position: 0% 100%;
+}
+
+/* ปลาสเนลฟิช */
+.animal-img.hadal {
+    background-image: url('animals.png');
+    background-size: 200% 200%;
+    background-position: 100% 100%;
+}
